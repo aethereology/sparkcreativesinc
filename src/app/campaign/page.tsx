@@ -39,7 +39,7 @@ const waysToGive = [
     icon: HandHeartIcon,
     title: "Give funds",
     body: `Suggested ${boxSponsorUsd} sponsors one complete Spark Box — supplies and creative tools in someone's hands.`,
-    action: cta.sponsorBox,
+    action: cta.campaignGift,
   },
   {
     icon: BuildingsIcon,
@@ -92,7 +92,7 @@ export default function CampaignPage() {
         ]}
       >
         <div className="flex flex-wrap gap-3">
-          <Button href={cta.sponsorBox.href}>{cta.sponsorBox.label}</Button>
+          <Button href={cta.campaignGift.href}>{cta.campaignGift.label}</Button>
           <Button href={cta.sponsorEvent.href} variant="outline">
             {cta.sponsorEvent.label}
           </Button>
@@ -203,7 +203,7 @@ export default function CampaignPage() {
       <CTASection
         title="One box at a time, in public"
         body={`A suggested ${boxSponsorUsd} sponsors a Spark Box. Every box moves the counter. Help us reach ${campaign.goal.boxes.toLocaleString("en-US")} by ${deadline}.`}
-        primary={cta.sponsorBox}
+        primary={cta.campaignGift}
         secondary={cta.donate}
       />
     </>

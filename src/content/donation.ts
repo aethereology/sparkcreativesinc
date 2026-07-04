@@ -12,6 +12,9 @@ export type Designation = {
 
 export const designations: Designation[] = [
   { id: "general", label: "Where it's needed most" },
+  // 2026 campaign designation (tasks/02) — flows to Stripe metadata + receipts
+  // via designationLabel(); used for campaign attribution in the scorecard.
+  { id: "campaign", label: "5,000 Boxes Campaign" },
   { id: "spark-boxes", label: "Spark Boxes", program: "spark-boxes" },
   { id: "spark-labs", label: "Spark Labs", program: "spark-labs" },
   { id: "spark-studio", label: "Spark Studio", program: "spark-studio" },
@@ -26,6 +29,7 @@ export const presetAmounts = [50, 100, 150, 200, 300, 500];
 /** Default amount pre-selected when a designation is chosen. */
 export const designationDefaults: Record<string, number> = {
   general: 100,
+  campaign: 150,
   "spark-boxes": 150,
   "spark-labs": 300,
   "spark-studio": 500,

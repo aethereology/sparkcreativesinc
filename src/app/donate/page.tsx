@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { PackageIcon, FlaskIcon, PlantIcon, RecycleIcon, ShieldCheckIcon } from "@phosphor-icons/react/ssr";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { Section, SectionHeading } from "@/components/layout/SectionWrapper";
+import { CampaignMatchBanner } from "@/components/content/CampaignMatchBanner";
 import { DonationForm } from "@/components/forms/DonationForm";
 import { JsonLd } from "@/components/JsonLd";
 import { org } from "@/content/org";
@@ -41,6 +42,8 @@ export default async function DonatePage(props: { searchParams: SearchParams }) 
           ]),
         ]}
       />
+
+      <CampaignMatchBanner />
 
       <PageHeader
         eyebrow="Donate"

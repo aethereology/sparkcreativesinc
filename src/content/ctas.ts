@@ -27,6 +27,8 @@ export const cta = {
   explorePrograms: { label: "Explore Programs", href: "/programs", intent: "explore" },
   // TODO(task 03): repoint to /sponsor once the corporate sponsorship page ships.
   sponsorEvent: { label: "Sponsor a Packing Event", href: "/contact?intent=partnership", intent: "partner" },
+  // Campaign-attributed gift (tasks/02) — designation drives scorecard tracking.
+  campaignGift: { label: "Sponsor a Spark Box", href: "/donate?designation=campaign", intent: "donate" },
 } satisfies Record<string, Cta>;
 
 export type CtaKey = keyof typeof cta;

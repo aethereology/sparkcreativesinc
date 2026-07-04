@@ -3,7 +3,7 @@
 **Priority:** 2
 **Calendar:** W2 (Jul 13)
 **Depends on:** Task 01 (`src/content/campaign.ts`)
-**Status:** not started
+**Status:** ✅ done (2026-07-04 — fact-guardian reviewed; zero payment-code changes needed)
 
 ## Goal
 
