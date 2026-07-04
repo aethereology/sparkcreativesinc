@@ -3,7 +3,7 @@
 **Priority:** 4
 **Calendar:** W2 (Jul 13)
 **Depends on:** nothing (document, not site code)
-**Status:** not started
+**Status:** ✅ done (2026-07-04 — fact-guardian audited; 4 leadership TODOs must clear before external use)
 
 ## Goal
 
