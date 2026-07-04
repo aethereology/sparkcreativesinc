@@ -10,6 +10,7 @@ const INQUIRY_TYPES = [
   "Donation",
   "Volunteer",
   "Partnership",
+  "Sponsor a packing event",
   "Host a Spark Lab",
   "Donate goods",
   "General",

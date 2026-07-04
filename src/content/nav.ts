@@ -26,6 +26,7 @@ export const mainNav: NavItem[] = [
     href: "/get-involved",
     children: [
       { label: "Donate Funds", href: "/donate" },
+      { label: "Sponsor a Packing Event", href: "/sponsor" },
       { label: "Donate Goods", href: "/get-involved#donate-goods" },
       { label: "Volunteer", href: "/get-involved#volunteer" },
       { label: "Partner With Us", href: "/get-involved#partner" },
@@ -58,6 +59,7 @@ export const footerGroups: { heading: string; links: NavLink[] }[] = [
     heading: "Get Involved",
     links: [
       { label: "Donate", href: "/donate" },
+      { label: "Sponsor a Packing Event", href: "/sponsor" },
       { label: "Donate Goods", href: "/get-involved#donate-goods" },
       { label: "Volunteer", href: "/get-involved#volunteer" },
       { label: "Partner With Us", href: "/get-involved#partner" },

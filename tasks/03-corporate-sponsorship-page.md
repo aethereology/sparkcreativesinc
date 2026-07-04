@@ -3,7 +3,7 @@
 **Priority:** 3
 **Calendar:** W2 (Jul 13)
 **Depends on:** Task 01
-**Status:** not started
+**Status:** ✅ done (2026-07-04 — fact-guardian + brand-qa reviewed; tier names/inclusions still TODO leadership confirm)
 
 ## Goal
 
