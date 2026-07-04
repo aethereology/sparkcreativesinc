@@ -18,6 +18,7 @@ export const mainNav: NavItem[] = [
       { label: "Spark Supply Network", href: "/programs/spark-supply-network" },
     ],
   },
+  { label: "Campaign", href: "/campaign" },
   { label: "Impact", href: "/impact" },
   { label: "About", href: "/about" },
   {
@@ -39,6 +40,7 @@ export const footerGroups: { heading: string; links: NavLink[] }[] = [
     links: [
       { label: "Home", href: "/" },
       { label: "Programs", href: "/programs" },
+      { label: "Campaign", href: "/campaign" },
       { label: "Impact", href: "/impact" },
       { label: "About", href: "/about" },
     ],
