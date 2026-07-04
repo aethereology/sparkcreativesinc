@@ -2,7 +2,7 @@
 
 **Priority:** 1 (build first — everything else references it)
 **Calendar:** W2 (Jul 13)
-**Status:** not started
+**Status:** ✅ done (2026-07-04, commit 34bff20 — fact-guardian + brand-qa reviewed)
 
 ## Goal
 
