@@ -2,7 +2,7 @@
 
 **Priority:** 11 (set up in W1, maintained weekly through Dec 31)
 **Depends on:** Task 01 (`campaign.ts` shape)
-**Status:** not started
+**Status:** ✅ done (2026-07-05 — pipeline pre-seeded with 40+ named targets; weekly Monday workflow documented)
 
 ## Goal
 
