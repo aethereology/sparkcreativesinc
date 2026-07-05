@@ -3,7 +3,7 @@
 **Priority:** 7
 **Calendar:** W3–4 (July) — before the next funds transfer to Cebu
 **Depends on:** nothing (documents, not site code)
-**Status:** not started
+**Status:** ✅ done (2026-07-05 — compliance-sentinel reviewed, no blockers; attorney review + preparer confirmation gate first use)
 
 ## Goal
 
