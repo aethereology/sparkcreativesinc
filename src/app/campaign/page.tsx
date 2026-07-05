@@ -143,8 +143,12 @@ export default function CampaignPage() {
                 <strong className="text-ink">{org.name}</strong>, EIN <strong className="text-ink">{org.ein}</strong>,
                 Jacksonville FL — several organizations have similar names, so please verify the EIN before
                 submitting a match request.
-                {/* TODO(task 04): link to /match once the employer-matching page ships. */}
               </p>
+              <div className="mt-4">
+                <Button href="/match" variant="outline">
+                  How employer matching works
+                </Button>
+              </div>
             </div>
           </div>
         </div>

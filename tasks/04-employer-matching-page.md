@@ -3,7 +3,7 @@
 **Priority:** 6
 **Calendar:** W3–4 — build only AFTER Kyle confirms the Benevity listing is live
 **Depends on:** Task 01; **human blocker:** Benevity registration (Kyle, W1)
-**Status:** blocked (Benevity listing not yet confirmed)
+**Status:** ✅ done (2026-07-05 — Benevity listing confirmed live by Kyle + verified by EIN search; fact-guardian + brand-qa reviewed. Other platform listings still TODO leadership confirm)
 
 ## Goal
 

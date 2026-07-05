@@ -48,8 +48,10 @@ export default async function ThankYouPage(props: { searchParams: SearchParams }
               employers match donations. Search your company&apos;s giving portal for{" "}
               <strong className="text-ink">{org.name}</strong>, EIN{" "}
               <strong className="text-ink">{org.ein}</strong> — and verify the EIN, since
-              several organizations have similar names.
-              {/* TODO(task 04): link to /match once the employer-matching page ships. */}
+              several organizations have similar names.{" "}
+              <a className="font-medium text-primary hover:underline" href="/match">
+                How matching works
+              </a>
             </p>
           </>
         ) : null}

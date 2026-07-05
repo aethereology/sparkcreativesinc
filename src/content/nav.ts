@@ -70,6 +70,7 @@ export const footerGroups: { heading: string; links: NavLink[] }[] = [
     heading: "Trust",
     links: [
       { label: "Impact", href: "/impact" },
+      { label: "Employer Matching", href: "/match" },
       { label: "Financials & Governance", href: "/about#governance" },
       { label: "501(c)(3) Info", href: "/about#governance" },
     ],
