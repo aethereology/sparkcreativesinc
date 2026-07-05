@@ -3,7 +3,7 @@
 **Priority:** 5
 **Calendar:** W2 (Jul 13)
 **Depends on:** Task 05 (case for support — reuse its approved language)
-**Status:** not started
+**Status:** ✅ done (2026-07-05 — fact-guardian audited; 5 TODO items gate first external presentation)
 
 ## Goal
 
