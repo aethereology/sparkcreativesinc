@@ -59,13 +59,15 @@ SparkCreatives **expenditure report** (attached template), including:
 
 ## 5. Records and unspent funds
 
-- The Receiving Party keeps original receipts for **at least 3 years** and
-  provides copies on request. *(Confirm the required period with the tax
-  preparer before signing — 7 years is commonly requested.)*
+- The Receiving Party keeps original receipts for **at least 7 years**
+  (consistent with the SparkCreatives Document Retention Policy,
+  docs/legal/document-retention-policy.md) and provides copies on request.
 - Unspent funds either (a) roll forward to the next approved event with
   SparkCreatives' written approval, or (b) are returned.
-- SparkCreatives may pause transfers if a report is more than 30 days
-  overdue, until reporting is current.
+- No new transfer will be initiated until the expenditure report for the
+  prior event has been received and reviewed by SparkCreatives.
+  SparkCreatives may pause transfers immediately for any missing or overdue
+  report, until reporting is current.
 
 ## 6. Term and termination
 
