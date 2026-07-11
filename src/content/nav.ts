@@ -18,6 +18,7 @@ export const mainNav: NavItem[] = [
       { label: "Spark Supply Network", href: "/programs/spark-supply-network" },
     ],
   },
+  { label: "Campaign", href: "/campaign" },
   { label: "Impact", href: "/impact" },
   { label: "About", href: "/about" },
   {
@@ -25,6 +26,7 @@ export const mainNav: NavItem[] = [
     href: "/get-involved",
     children: [
       { label: "Donate Funds", href: "/donate" },
+      { label: "Sponsor a Packing Event", href: "/sponsor" },
       { label: "Donate Goods", href: "/get-involved#donate-goods" },
       { label: "Volunteer", href: "/get-involved#volunteer" },
       { label: "Partner With Us", href: "/get-involved#partner" },
@@ -39,6 +41,7 @@ export const footerGroups: { heading: string; links: NavLink[] }[] = [
     links: [
       { label: "Home", href: "/" },
       { label: "Programs", href: "/programs" },
+      { label: "Campaign", href: "/campaign" },
       { label: "Impact", href: "/impact" },
       { label: "About", href: "/about" },
     ],
@@ -56,6 +59,7 @@ export const footerGroups: { heading: string; links: NavLink[] }[] = [
     heading: "Get Involved",
     links: [
       { label: "Donate", href: "/donate" },
+      { label: "Sponsor a Packing Event", href: "/sponsor" },
       { label: "Donate Goods", href: "/get-involved#donate-goods" },
       { label: "Volunteer", href: "/get-involved#volunteer" },
       { label: "Partner With Us", href: "/get-involved#partner" },
@@ -66,6 +70,7 @@ export const footerGroups: { heading: string; links: NavLink[] }[] = [
     heading: "Trust",
     links: [
       { label: "Impact", href: "/impact" },
+      { label: "Employer Matching", href: "/match" },
       { label: "Financials & Governance", href: "/about#governance" },
       { label: "501(c)(3) Info", href: "/about#governance" },
     ],

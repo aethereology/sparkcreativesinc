@@ -10,6 +10,7 @@ import {
   HeartIcon,
   GiftIcon,
   HandshakeIcon,
+  PackageIcon,
   UsersThreeIcon,
   XIcon,
 } from "@phosphor-icons/react/ssr";
@@ -32,6 +33,7 @@ function isActive(pathname: string, href: string) {
 type HelpItem = { label: string; href: string; hint: string; Icon: ComponentType<IconProps> };
 const helpWays: HelpItem[] = [
   { label: "Donate Funds", href: "/donate", hint: "Fund Spark Boxes, learning, and creative pathways.", Icon: HeartIcon },
+  { label: "Sponsor a Packing Event", href: "/sponsor", hint: "Your team packs Spark Boxes — sponsorship plus team-building.", Icon: PackageIcon },
   { label: "Donate Goods", href: "/get-involved#donate-goods", hint: "Send surplus materials, supplies, and creative tools.", Icon: GiftIcon },
   { label: "Volunteer", href: "/get-involved#volunteer", hint: "Sort, pack, mentor, and help run programs.", Icon: UsersThreeIcon },
   { label: "Partner With Us", href: "/get-involved#partner", hint: "Bring SparkCreatives to your school or community.", Icon: HandshakeIcon },

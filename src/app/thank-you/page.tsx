@@ -37,11 +37,23 @@ export default async function ThankYouPage(props: { searchParams: SearchParams }
         <h1 className="mt-6 font-display text-4xl font-semibold">{heading}</h1>
         <p className="mt-4 text-lg text-ink-soft">{body}</p>
         {isDonation ? (
-          <p className="mt-2 text-sm text-ink-faint">
-            {org.name} is a {org.legalStatus} (EIN {org.ein}). Donations are
-            tax-deductible to the extent allowed by law. No goods or services were
-            provided in exchange for this contribution.
-          </p>
+          <>
+            <p className="mt-2 text-sm text-ink-faint">
+              {org.name} is a {org.legalStatus} (EIN {org.ein}). Donations are
+              tax-deductible to the extent allowed by law. No goods or services were
+              provided in exchange for this contribution.
+            </p>
+            <p className="mx-auto mt-6 max-w-md rounded-lg border border-border bg-surface-2 p-4 text-sm text-ink-soft">
+              <strong className="text-ink">Your employer may double your gift:</strong> many
+              employers match donations. Search your company&apos;s giving portal for{" "}
+              <strong className="text-ink">{org.name}</strong>, EIN{" "}
+              <strong className="text-ink">{org.ein}</strong> — and verify the EIN, since
+              several organizations have similar names.{" "}
+              <a className="font-medium text-primary hover:underline" href="/match">
+                How matching works
+              </a>
+            </p>
+          </>
         ) : null}
 
         <div className="mt-8 flex flex-wrap justify-center gap-3">

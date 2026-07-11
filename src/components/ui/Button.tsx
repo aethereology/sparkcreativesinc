@@ -31,7 +31,12 @@ type BaseProps = {
   onClick?: () => void;
 };
 
-type AsLink = BaseProps & { href: string };
+type AsLink = BaseProps & {
+  href: string;
+  /** For external links: pass target="_blank" with rel="noopener noreferrer". */
+  target?: "_blank";
+  rel?: string;
+};
 type AsButton = BaseProps & {
   href?: undefined;
   type?: "button" | "submit";
@@ -44,7 +49,13 @@ export function Button(props: AsLink | AsButton) {
 
   if (props.href !== undefined) {
     return (
-      <Link href={props.href} onClick={onClick} className={classes}>
+      <Link
+        href={props.href}
+        onClick={onClick}
+        target={props.target}
+        rel={props.rel}
+        className={classes}
+      >
         {children}
       </Link>
     );

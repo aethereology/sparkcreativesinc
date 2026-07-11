@@ -25,6 +25,12 @@ export const cta = {
   donateGoodsOrMaterials: { label: "Donate Goods or Materials", href: "/get-involved#donate-goods", intent: "goods" },
   contact: { label: "Contact Us", href: "/contact", intent: "contact" },
   explorePrograms: { label: "Explore Programs", href: "/programs", intent: "explore" },
+  sponsorEvent: { label: "Sponsor a Packing Event", href: "/sponsor", intent: "partner" },
+  // intent slug must match INQUIRY_TYPES "Sponsor a packing event" in ContactForm.tsx
+  // (lowercased, spaces → hyphens) or pre-selection silently breaks.
+  sponsorInquiry: { label: "Start the conversation", href: "/contact?intent=sponsor-a-packing-event", intent: "contact" },
+  // Campaign-attributed gift (tasks/02) — designation drives scorecard tracking.
+  campaignGift: { label: "Sponsor a Spark Box", href: "/donate?designation=campaign", intent: "donate" },
 } satisfies Record<string, Cta>;
 
 export type CtaKey = keyof typeof cta;
