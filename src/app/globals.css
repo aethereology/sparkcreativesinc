@@ -102,6 +102,7 @@
   --success: #15803d;
   --destructive: #b91c1c;
   --ring: #c2410c;
+
 }
 
 @media (prefers-color-scheme: dark) {
@@ -244,5 +245,48 @@
 
   .mark-orbit .orbit-dot {
     animation: none;
+  }
+
+}
+
+/*
+  Scroll-linked donation sequence. The muted base layer remains readable at
+  every point; GSAP crossfades only the colored duplicate above it.
+*/
+.spark-scroll-intro {
+  --spark-hue: 35;
+  --spark-chroma: 0;
+  --spark-lightness: 52%;
+}
+
+.spark-scroll-word {
+  display: grid;
+  width: fit-content;
+  font-family: var(--font-display), ui-serif, Georgia, serif;
+}
+
+.spark-scroll-word-base,
+.spark-scroll-word-active {
+  grid-area: 1 / 1;
+}
+
+.spark-scroll-word-base {
+  color: var(--color-ink-faint);
+}
+
+.spark-scroll-word-active {
+  color: var(--color-primary);
+  color: oklch(var(--spark-lightness) var(--spark-chroma) var(--spark-hue));
+  opacity: 0;
+  will-change: opacity;
+}
+
+.spark-scroll-item:first-child .spark-scroll-word-active {
+  opacity: 1;
+}
+
+@media (prefers-color-scheme: dark) {
+  .spark-scroll-intro {
+    --spark-lightness: 72%;
   }
 }

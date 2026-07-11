@@ -17,9 +17,10 @@
  */
 
 import * as React from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 
 import { cn } from "@/lib/utils";
+import { useHydratedReducedMotion } from "@/lib/use-hydrated-reduced-motion";
 
 export interface CircuitNode {
   id: string;
@@ -115,7 +116,7 @@ export function CircuitBoard({
   className,
   ...props
 }: CircuitBoardProps) {
-  const reducedMotion = useReducedMotion();
+  const reducedMotion = useHydratedReducedMotion();
   const nodeMap = React.useMemo(
     () => new Map(nodes.map((node) => [node.id, node])),
     [nodes],

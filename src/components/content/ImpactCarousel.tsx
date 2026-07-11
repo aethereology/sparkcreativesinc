@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import useEmblaCarousel from "embla-carousel-react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import {
   HandHeartIcon,
   HouseLineIcon,
@@ -13,6 +13,7 @@ import {
   type Icon,
 } from "@phosphor-icons/react";
 import { cn } from "@/lib/utils";
+import { useHydratedReducedMotion } from "@/lib/use-hydrated-reduced-motion";
 import type { ImpactMetric } from "@/content/metrics";
 
 /** Icons stay in the component layer (content layer is data-only). */
@@ -30,7 +31,7 @@ const METRIC_ICONS: Record<string, Icon> = {
  * them; until then a themed placeholder renders (same pattern as ProcessFlow).
  */
 export function ImpactCarousel({ metrics }: { metrics: ImpactMetric[] }) {
-  const reduceMotion = useReducedMotion();
+  const reduceMotion = useHydratedReducedMotion();
   const [emblaRef, emblaApi] = useEmblaCarousel({
     loop: true,
     align: "center",

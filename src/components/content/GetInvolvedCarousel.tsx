@@ -7,12 +7,13 @@ import {
   PackageIcon,
   UsersIcon,
 } from "@phosphor-icons/react";
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 
 import { AnimatedArrow } from "@/components/ui/animated-arrow";
 import { cta } from "@/content/ctas";
 import { cn } from "@/lib/utils";
+import { useHydratedReducedMotion } from "@/lib/use-hydrated-reduced-motion";
 
 const ROUTES = [
   {
@@ -181,7 +182,7 @@ function GetInvolvedMobilePanel({
 }
 
 export function GetInvolvedCarousel({ className }: { className?: string }) {
-  const reducedMotion = useReducedMotion();
+  const reducedMotion = useHydratedReducedMotion();
   const defaultIndex = clampIndex(1, ROUTES.length);
   const [expanded, setExpanded] = useState(false);
   const [activeIndex, setActiveIndex] = useState(defaultIndex);

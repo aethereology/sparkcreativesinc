@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/content/Hero";
+import { SparkScrollIntro } from "@/components/content/SparkScrollIntro";
 import { ProcessFlow } from "@/components/content/ProcessFlow";
 import { ProgramHoverExpand } from "@/components/content/ProgramHoverExpand";
 import { ProgramCircuit } from "@/components/content/ProgramCircuit";
@@ -38,50 +39,68 @@ export default function HomePage() {
 
       <Hero />
 
-      <Section tone="paper">
+      <SparkScrollIntro />
+
+      <Section tone="paper" id="how-it-works" className="lg:py-28">
         <SectionHeading
-          eyebrow="How it works"
-          title="From surplus to opportunity, step by step"
-          lede="Donated goods and funds become tangible programs people can use, learn from, and grow with."
+          eyebrow="How it moves"
+          title={
+            <>
+              One handoff opens <span className="italic text-primary">the next.</span>
+            </>
+          }
+          lede="Donated materials move through a volunteer-powered chain—from collection and packing to delivery, hands-on learning, and continued support."
+          className="max-w-3xl [&_h2]:text-4xl sm:[&_h2]:text-5xl"
         />
-        <div className="mt-12">
+        <div className="mt-14">
           <ProcessFlow />
         </div>
       </Section>
 
-      <Section tone="muted">
-        <SectionHeading
-          eyebrow="Programs"
-          title="Four programs, one ecosystem"
-          lede="Each program plays a distinct role — and they hand off to one another."
-        />
-        <div className="mt-10">
-          <ProgramHoverExpand />
-        </div>
-        <div className="mt-6">
-          <Button href="/programs" variant="ghost">
-            See how the programs connect →
+      <Section tone="muted" className="border-y border-border/60 lg:py-28">
+        <div className="grid items-end gap-7 lg:grid-cols-[1fr_auto]">
+          <SectionHeading
+            eyebrow="The programs"
+            title="One system. Four jobs."
+            lede="Spark Supply Network gathers. Spark Boxes equip. Spark Labs teach. Spark Studio supports what comes next."
+            className="max-w-3xl [&_h2]:text-4xl sm:[&_h2]:text-5xl"
+          />
+          <Button href="/programs" variant="outline" className="w-fit rounded-full bg-surface/50">
+            Meet the four programs
           </Button>
+        </div>
+        <div className="mt-12">
+          <ProgramHoverExpand />
         </div>
       </Section>
 
-      <Section tone="paper">
+      <Section tone="paper" className="lg:py-28">
         <SectionHeading
           align="center"
           eyebrow="The ecosystem"
-          title="Programs that work together"
-          lede="Spark Supply Network gathers resources, Spark Boxes create access, Spark Labs turn materials into learning, and Spark Studio helps people grow — one circular economy."
+          title={
+            <>
+              Each program makes <span className="italic text-accent">the next one possible.</span>
+            </>
+          }
+          lede="Materials enter through the Supply Network, reach people through Spark Boxes, become learning in Spark Labs, and grow into projects and leadership in Spark Studio."
+          className="max-w-3xl [&_h2]:text-4xl sm:[&_h2]:text-5xl"
         />
-        <div className="mt-12">
+        <div className="mx-auto mt-12 max-w-5xl rounded-[2rem] border border-border/80 bg-surface/45 px-3 py-8 shadow-[0_24px_70px_rgba(70,48,29,0.07)] backdrop-blur-sm sm:px-8">
           <ProgramCircuit />
         </div>
       </Section>
 
-      <Section tone="surface">
+      <Section tone="surface" className="border-y border-border/60 lg:py-28">
         <SectionHeading
-          eyebrow="Impact snapshot"
-          title="What we've done so far"
-          lede="A snapshot of our work to date. We report honestly and confirm figures before we publish them."
+          eyebrow="Impact to date"
+          title={
+            <>
+              Count what <span className="italic text-primary">moved.</span>
+            </>
+          }
+          lede="Boxes packed. Families supported. Volunteers involved. Useful material kept out of landfills. Every figure below is leadership-confirmed."
+          className="max-w-3xl [&_h2]:text-4xl sm:[&_h2]:text-5xl"
         />
         <div className="mt-10">
           <ImpactCarousel metrics={impactMetrics} />
@@ -93,17 +112,22 @@ export default function HomePage() {
         ) : null}
         <div className="mt-8">
           <Button href="/impact" variant="outline">
-            See our full impact
+            See the full impact report
           </Button>
         </div>
       </Section>
 
-      <Section tone="paper">
+      <Section tone="paper" className="lg:py-28">
         <SectionHeading
           align="center"
-          eyebrow="Get involved"
-          title="Find your way in"
-          lede="However you want to help, there's a clear next step."
+          eyebrow="Your part"
+          title={
+            <>
+              Bring what <span className="italic text-accent">you can.</span>
+            </>
+          }
+          lede="Fund a box. Share useful goods. Sort, pack, teach, or mentor. Partner through your school, business, or community."
+          className="max-w-3xl [&_h2]:text-4xl sm:[&_h2]:text-5xl"
         />
         <div className="mt-10">
           <GetInvolvedCarousel />
@@ -111,8 +135,8 @@ export default function HomePage() {
       </Section>
 
       <CTASection
-        title="Help turn surplus into opportunity"
-        body="Your support puts supplies, learning, and mentorship directly into the hands of people who can build from them."
+        title="Start with one Spark Box."
+        body="One sponsored box puts useful supplies and creative tools directly into people’s hands. It can be a first step toward learning, mentorship, or a project of their own."
         primary={cta.sponsorBox}
         secondary={cta.donate}
       />

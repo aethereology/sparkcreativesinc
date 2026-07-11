@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 import { InstagramLogoIcon, UserIcon } from "@phosphor-icons/react";
 import { A11y, Autoplay, EffectCreative, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
@@ -10,6 +10,7 @@ import "swiper/css/effect-creative";
 import "swiper/css/pagination";
 
 import { cn } from "@/lib/utils";
+import { useHydratedReducedMotion } from "@/lib/use-hydrated-reduced-motion";
 import type { LeadershipMember } from "@/content/leadership";
 
 const css = `
@@ -45,7 +46,7 @@ export function LeadershipCarousel({
   people: LeadershipMember[];
   className?: string;
 }) {
-  const reducedMotion = useReducedMotion();
+  const reducedMotion = useHydratedReducedMotion();
 
   return (
     <motion.div
