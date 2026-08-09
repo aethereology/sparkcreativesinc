@@ -13,7 +13,7 @@ repo).
 
 ---
 
-## Topline (as of 2026-07-05)
+## Topline (as of 2026-08-09)
 
 | Metric | Now | Target | Field in campaign.ts |
 |---|---:|---:|---|
@@ -21,10 +21,82 @@ repo).
 | GIK booked (fair market value) | $0 | $700,000 | `gikBookedUsd` |
 | Boxes packed | 84 | 5,000 | `boxesPacked` |
 | Prospects asked | 0 | 40 | — |
-| Grants submitted | 0 | 15 | — |
+| Grants submitted | 5 | 15 | — |
 | Asks made this week | 0 | ≥5 | — |
 
 ## Weekly log
+
+### 2026-08-09 — cycles #2 (07-27) and #3 (08-03) reconciled in one pass
+
+Both cloud cycles fired on schedule; this entry folds both into the live file
+rather than backfilling separate W4/W5 blocks retroactively.
+
+- **Wins:** 5 grant applications drafted and awaiting review (~$31k in asks) —
+  DanPaul $15,000, CF NE Florida Capacity Building $10,000, CF NE Florida
+  Small Organizations $2,000, Captain Planet ecoSolution $2,500, Kars4Kids
+  $1,500, all in `docs/campaign/grants/` in the ops repo. 10 new prospect
+  briefs across the two cycles. Jim Moran Foundation ($25k–$75k, Duval
+  eligible, rolling LOI open until the ~Oct 15 blackout) marked
+  `approved to draft` today — next cycle drafts the LOI. Cycle #3 added zero
+  tracker rows *on purpose*: every candidate failed a real gate, and the
+  agents declined to pad the pipeline.
+- **Corrections this pass:** Jaguars Foundation and Awesome Foundation
+  pipeline rows moved `identified` → `submitted` (both submitted 2026-07-10;
+  the stages had been stale for a month). Global Fund for Children marked
+  **fails eligibility today** — it requires a Philippines-registered, locally
+  led grantee partner, which SparkCreatives does not have.
+- **Stuck:**
+  (a) Cash/GIK/boxes still $0 / $0 / 84 — no human has reported a new number
+  since 2026-07-03/07-05, now 5 weeks running. This is the single most
+  important gap in this file.
+  (b) **Cloud egress has been blocked for three straight cycles** — WebFetch
+  and `api.grants.gov` return 403 from the sandbox proxy (WebSearch works).
+  Consequence: *not one deadline or guideline in the 5 grant drafts was read
+  from a primary source.* Reconfirm every one before submitting. The federal
+  sweep has never actually run.
+  (c) Three submitted grants — Walmart $5k, CF NE Florida Art Ventures $10k,
+  FL Division of Arts & Culture $7.5k — have **no row at all** in the pipeline
+  tables below. Left as a flag; adding rows is a structural change needing a
+  human call on where they belong.
+  (d) Hobbs Foundation's possible Aug 1 LOI deadline has passed unconfirmed —
+  needs a direct call to establish missed vs. late-submission-possible.
+  (e) Publix ambiguity: the new "Publix Super Markets Charities" brief may or
+  may not be a different channel from `GRANT_TRACKER.md`'s "Publix Charities"
+  row, which is ineligible until ~2030. Confirm before acting on the brief.
+  (f) The two CF NE Florida drafts may not be independently stackable —
+  resolve with the Foundation before either goes out.
+- **Process fix applied today:** cycles #2 and #3 both reported this file's
+  diff as "never applied." It *had* been applied locally but never committed
+  or pushed, so the cloud run — which clones the public repo — kept reading
+  the old numbers and re-proposing the same diff. **A digest diff is not
+  applied until it is pushed.**
+- **Next five asks (named):**
+  1. Jim Moran Foundation — K — $25k–$75k — LOI drafts next cycle, submit before the ~Oct 15 blackout
+  2. Lucy Gooding Charitable Foundation — K — $5k–$15k — phone (904) 635-6441 to confirm process; no public portal exists
+  3. The Pollination Project — K — $1k — apply (rolling); verify the $500-vs-$1,000 amount and the under-$10k budget rule first
+  4. Publix Super Markets Charities — M — $5k–$10k — confirm it's a distinct channel from the ineligible-until-~2030 row first
+  5. Crowley Maritime — K — in-kind freight/container — cite the Sponsored by GRACE precedent directly
+
+### 2026-07-22 (cycle #1) — first weekly fundraising-cadence run
+
+- **Wins:** Weekly fundraising cadence activated
+  (`docs/ops/weekly-fundraising-cadence.md`) — the previously-idle
+  fundraising agents now run on a schedule. This cycle produced 5 prospect
+  briefs (Good360, Kids In Need, CSX, Florida Blue Foundation, THE PLAYERS),
+  the full year-end email series (E1–E5 + GivingTuesday captions), and 4 new
+  grant opportunities on the tracker (Captain Planet ecoSolution, Kars4Kids,
+  Max & Victoria Dreyfus, Together Women Rise). Grants-submitted reconciled to
+  5 (Walmart, Art Ventures, Jaguars, Awesome Foundation, FL-DAC — all
+  submitted 2026-07-10).
+- **Stuck:** 0 asks made; every pipeline row is still at "identified." Briefs
+  and drafts are prep, not asks. Binding constraint is human review/approval
+  capacity, not draft supply.
+- **Next cycle's five moves (advance identified → intro'd):** (1) DanPaul
+  Foundation — mark `approved to draft`; (2) CF NE Florida Capacity Building
+  ($10k) — confirm cycle open, then `approved to draft`; (3) Good360
+  membership application (biggest GIK lever); (4) CSX — warm-intro check for a
+  packing-event day; (5) THE PLAYERS Red Coats — open the relationship now for
+  the May 2027 window.
 
 ### 2026-07-06 (W1) — template, copy this block each Monday
 
@@ -69,7 +141,7 @@ Owners: **M**aureen · **K**yle · **A**ngeline · **Mi**leah · **L**ucas.
 
 | Prospect | Owner | Stage | Amount | Next action · date |
 |---|---|---|---|---|
-| Jacksonville Jaguars Foundation | M | identified | $10k–$25k | Verify grant cycle + application path |
+| Jacksonville Jaguars Foundation | M | **submitted** (2026-07-10, per GRANT_TRACKER.md) | $5,000 | Await decision (pays Aug per tracker). Relationship follow-up: Peter Racine, President |
 | THE PLAYERS Championship (PGA Tour) | M | identified | $10k–$25k | Verify grant cycle (large NE-FL grantmaker) |
 | Delores Barr Weaver funds @ Community Foundation for NE Florida | M | identified | $10k–$25k | Verify current process at CFNEFL |
 
@@ -84,13 +156,13 @@ Owners: **M**aureen · **K**yle · **A**ngeline · **Mi**leah · **L**ucas.
 | Truist Foundation (regional) | K | identified | $10k–$25k | Check open cycle, batch 2 |
 | Wells Fargo Foundation (regional) | K | identified | $10k–$25k | Check open cycle, batch 2 |
 | Community Foundation for Palm Beach & Martin Counties — Summer Program Grant | K | identified | up to $75k | **Verify geographic eligibility first** (deadline believed Dec 19 — reconfirm) |
-| Global Fund for Children (grassroots, fits Cebu) | K | identified | ~$12k | Draft in batch 1 (W4) |
+| Global Fund for Children (grassroots, fits Cebu) | K | identified — **fails eligibility today** (found 2026-08-03) | ~$12k | **Do not draft.** GFC requires the grantee partner itself be Philippines-registered and locally led; SparkCreatives has no Cebu-registered entity. Same gate already logged for Metrobank HEAL and Partnership for Youth. Hold pending a Cebu partner entity, or reclassify to relationship-first — leadership call |
 
 ### Micro-grants (fast, low-effort)
 
 | Prospect | Owner | Stage | Amount | Next action · date |
 |---|---|---|---|---|
-| Awesome Foundation Jacksonville | K | identified | $1k | Apply July (monthly cycle) |
+| Awesome Foundation Jacksonville | K | **submitted** (2026-07-10, per GRANT_TRACKER.md) | $1k | Await monthly chapter vote. **Unresolved 2 cycles running:** no active Jacksonville chapter found in the foundation's own directory (only Miami/Orlando/Gainesville/Key West show active in FL) — verify which chapter actually received the application |
 | The Pollination Project | K | identified | $1k | Apply July (rolling) |
 
 ### Gifts-in-kind (the $700k engine)
@@ -131,6 +203,26 @@ Owners: **M**aureen · **K**yle · **A**ngeline · **Mi**leah · **L**ucas.
 
 ## Pace check (compute each Monday)
 
-Weeks remaining to Dec 31: **25** (from Jul 6). Required average pace:
-~$12k cash/week · ~$28k GIK/week · ~197 boxes/week. Flag any track >20%
-behind pace in the weekly log — the Monday meeting exists to hear it.
+Weeks remaining to Dec 31: **20.6** (from Aug 9; was 25 at W1 launch on
+Jul 6, 23 at cycle #1). Required average pace, recomputed against zero
+reported progress: **~$14,600 cash/week · ~$34,000 GIK/week · ~239
+boxes/week** — up from ~$12k / ~$28k / ~197 at launch. The required rate
+climbs every week the actuals stay flat. Flag any track >20% behind pace in
+the weekly log — the Monday meeting exists to hear it.
+
+**Actual trailing pace: $0/week cash, $0/week GIK, 0 net boxes/week** (84
+total, unchanged since 2026-07-03/07-05). All three tracks are effectively
+100% behind pace — flagged in every cycle since #1 and unresolved five weeks
+running. Either a step-change in ask volume is coming, or the
+$300k/$700k/5,000-box goal needs a formal board-level re-scope. This is a
+leadership decision, not an agent problem, and it is overdue.
+
+**Cycle-1 pace flag (2026-07-22, kept for history):** cash $0, GIK $0, boxes 84 — all three tracks are
+effectively at zero against a target needing five figures per week, so every
+track is >20% behind and the gap compounds weekly. The constraint is getting
+asks in front of donors, not producing materials (this cycle proved materials
+can be generated fast). Translation: approvals + outreach are now the
+bottleneck, and the $300k/$700k/5,000 targets are not reachable on linear pace
+without either a step-change in ask volume or a formal re-scoping of the
+Dec 31 goal. Recommend leadership treat the goal as stretch/aspirational and
+set a realistic internal floor.

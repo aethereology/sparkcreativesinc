@@ -4,7 +4,7 @@
 Keep it *state-based*, not a diary: overwrite stale facts, append a one-line
 entry to the Session Log. This file is auto-loaded via AGENTS.md.
 
-*Last updated: 2026-07-05.*
+*Last updated: 2026-08-09.*
 
 ## The mission
 
@@ -14,9 +14,33 @@ ED + PM start Oct 1; full run-rate Jan 2027 from $115k banked runway) plus box
 logistics and ops. Kyle (VP/COO) is the user; Maureen (ED) + Mileah (PM) hold
 the donor network; capacity is Maureen + Kyle at 15–20 hrs/wk.
 
-## Current state (2026-07-05)
+## Current state (2026-08-09)
 
-- **Progress:** 84 boxes packed (verified) · $0 cash · $0 GIK · campaign just launched.
+- **Progress:** 84 boxes packed (verified) · $0 cash · $0 GIK · **unchanged
+  for 5 weeks.** 5 grants submitted ($28,500 in asks, awaiting decisions),
+  5 more drafted (~$31k, awaiting leadership review). ~20.6 weeks to Dec 31;
+  required pace is now ~$14.6k cash/wk, ~$34k GIK/wk, ~239 boxes/wk against
+  a trailing actual of zero on all three. Re-scope-or-step-change is a
+  leadership decision that is now overdue — see `docs/campaign/scorecard.md`.
+- **The site is LIVE at https://www.sparkcreativesinc.org** (apex 301s to
+  www). Vercel + this repo. Not yet end-to-end verified: no test donation has
+  been pushed through Stripe in production and no contact-form submission has
+  been confirmed delivered — treat "payments and email work" as an assumption
+  until someone transacts $1 and watches the inbox.
+- **Weekly fundraising cadence runs itself** — a cloud routine fires Mondays
+  7:05am ET and pushes a digest to the *private* ops repo
+  `aethereology/sparkcreativesinc-ops` (repo root, one level up from `web/`).
+  Read the newest `docs/ops/digests/*.md` there before touching campaign
+  numbers. Cycles #1–#3 done. **Cron needs changing `5 11 * * 1` → `5 12 * * 1`
+  after ~Nov 1** or the run drifts an hour when DST ends.
+- **Digest diffs land in THIS repo and are not applied until pushed.** Cycles
+  #2 and #3 both reported the scorecard diff as "never applied"; it had been
+  applied locally but never committed, so the cloud clone kept reading stale
+  numbers and re-proposing it. Commit and push scorecard edits the same day.
+- **Cloud egress is blocked** in the routine's sandbox — WebFetch and
+  `api.grants.gov` return 403 (WebSearch works). Three cycles running. So no
+  funder deadline or guideline in the 5 grant drafts was read from a primary
+  source; every one needs reconfirmation before submission.
 - **Live infrastructure:** Stripe (production), Benevity listing (findable by
   EIN 33-4477854 — several name-collision orgs exist, ALWAYS use the EIN),
   Candid 2026 Platinum Seal, FDACS small-charity exemption CH79169
@@ -94,3 +118,9 @@ the donor network; capacity is Maureen + Kyle at 15–20 hrs/wk.
   governance suite + flagged the FDACS $50k trigger; fiscal agreement updated
   to 7-year retention + no-transfer-until-report rule. MEMORY.md created and
   wired into AGENTS.md. All committed + pushed + deploy verified.
+- **2026-08-09** — Reconciled cadence cycles #2 (07-27) and #3 (08-03) into
+  `docs/campaign/scorecard.md`: grants-submitted 0→5 ($28,500), Jaguars and
+  Awesome Foundation stages corrected to `submitted`, Global Fund for Children
+  marked fails-eligibility, pace check recomputed to 20.6 weeks. Found and
+  fixed the root cause of the recurring "diff never applied" complaint (local
+  edit was never committed). Confirmed the site is live on the real domain.
