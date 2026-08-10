@@ -9,6 +9,20 @@ export const org = {
   legalStatus: "501(c)(3) public charity",
   // EIN confirmed by leadership 2026-06-11.
   ein: "33-4477854",
+  /**
+   * Organizational age basis — verified 2026-08-10 against the IRS determination
+   * letter in `grant_materials/SparkCreatives_Governance_Resolution_and_IRS_Letter.pdf`.
+   *
+   * USE THIS FOR ANY AGE CLAIM. Early grant drafts said "entering its third year"
+   * and "approximately two years old" — both are wrong. As of Aug 2026 the
+   * organization is ~17 months old. Several funders gate on organizational age
+   * (CF NE Florida requires a 2-year work history; Publix Charities 5+ years;
+   * Weyerhaeuser 7+), so getting this wrong costs real applications.
+   */
+  exemptionEffectiveDate: "2025-03-27",
+  irsDeterminationLetterDate: "2025-05-28",
+  publicCharityStatus: "170(b)(1)(A)(vi)",
+  fiscalYearEnd: "December 31",
   tagline: "Turn surplus into opportunity.",
   thesis:
     "SparkCreatives transforms donated goods and creative materials into hands-on programs that help young people, families, and emerging creatives build confidence, skills, leadership, and sustainable pathways forward.",
