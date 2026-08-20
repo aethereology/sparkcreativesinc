@@ -13,7 +13,7 @@ repo).
 
 ---
 
-## Topline (as of 2026-08-09)
+## Topline (as of 2026-08-20)
 
 | Metric | Now | Target | Field in campaign.ts |
 |---|---:|---:|---|
@@ -25,6 +25,46 @@ repo).
 | Asks made this week | 0 | ≥5 | — |
 
 ## Weekly log
+
+### 2026-08-20 — cycles #4 (08-10) and #5 (08-17) applied
+
+Both cycles' diffs are folded in here. Cycle #4's was never pushed, so cycle
+#5 re-flagged it — the second recurrence of the same failure. **A digest diff
+is not applied until it is pushed.**
+
+- **Grants topline unchanged at 5 submitted / $28,500.** Independently
+  recounted from `GRANT_TRACKER.md` by cycle #5. No new submission has gone
+  out since 2026-07-10 — six weeks.
+- **Drafts ready, not sent:** DanPaul ($15,000, verified clean, no deadline,
+  **3rd cycle sitting unsubmitted**), Kars4Kids ($5,000, ask corrected up from
+  $1,500), Jim Moran LOI ($25,000, drafted cycle #4). Two dead: CF NE Florida
+  Capacity Building (ineligible, $100k budget floor) and Captain Planet
+  (program absent from the funder's own site).
+- **Governance data corrected across the repo (2026-08-20).** The board is
+  **three** directors — Maureen Ella, Kyle Lamban, Angeline Sals — with no
+  independents. `MEMORY.md` had asserted "the 5 execs ARE the board," which was
+  false and, because agents treat that file as authoritative, propagated into
+  funder-facing drafts and caused cycle #5's honesty gate to flag the *correct*
+  three-person figure as an error. Machine-readable source is now the `board`
+  export in `src/content/leadership.ts`.
+- **Organizational age corrected in four more drafts** — "two years old" /
+  "third year" replaced with the verified ~17 months (exemption effective
+  2025-03-27).
+- **Three scorecard row mechanisms were mislabeled** (cycle #5): Office Depot's
+  "Start Proud!" funds public schools directly, not nonprofits; Wawa Foundation
+  is an LOI-gated grant program, not a packing-event sponsor; Truist
+  Foundation's decision lands after Dec 31, so it is a 2027 item.
+- **Stuck, and it is the same thing every week:** cash $0, GIK $0, boxes 84 —
+  **7 weeks flat.** Nothing in the pipeline has moved from `identified`. The
+  binding constraint has never been draft supply.
+- **Carried unresolved for a 3rd cycle:** the Rotary District 6970 FDACS
+  question (must be answered before any club speaking slot that leads to an
+  ask) and the FDACS $50k crossing-date calculation, which gets more urgent as
+  simultaneous five-figure asks accumulate.
+- **Next five asks (named):** 1. DanPaul — **send it** (K) · 2. Kars4Kids —
+  confirm the budget split, submit (K) · 3. Jim Moran LOI — Maureen review,
+  submit (M) · 4. Catholic parishes / Simbang Gabi Dec 15–23 — outreach must
+  start now, not W7–8 (M) · 5. Lucy Gooding — phone (904) 635-6441 (K)
 
 ### 2026-08-09 — cycles #2 (07-27) and #3 (08-03) reconciled in one pass
 
@@ -203,9 +243,9 @@ Owners: **M**aureen · **K**yle · **A**ngeline · **Mi**leah · **L**ucas.
 
 ## Pace check (compute each Monday)
 
-Weeks remaining to Dec 31: **20.6** (from Aug 9; was 25 at W1 launch on
-Jul 6, 23 at cycle #1). Required average pace, recomputed against zero
-reported progress: **~$14,600 cash/week · ~$34,000 GIK/week · ~239
+Weeks remaining to Dec 31: **19.0** (from Aug 20; was 25 at W1 launch on
+Jul 6, 20.6 on Aug 9). Required average pace, recomputed against zero
+reported progress: **~$15,789 cash/week · ~$36,842 GIK/week · ~259
 boxes/week** — up from ~$12k / ~$28k / ~197 at launch. The required rate
 climbs every week the actuals stay flat. Flag any track >20% behind pace in
 the weekly log — the Monday meeting exists to hear it.

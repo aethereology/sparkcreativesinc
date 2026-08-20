@@ -4,7 +4,7 @@
 Keep it *state-based*, not a diary: overwrite stale facts, append a one-line
 entry to the Session Log. This file is auto-loaded via AGENTS.md.
 
-*Last updated: 2026-08-09.*
+*Last updated: 2026-08-20.*
 
 ## The mission
 
@@ -69,12 +69,26 @@ the donor network; capacity is Maureen + Kyle at 15–20 hrs/wk.
 1. **FDACS $50k trigger** — crossing $50k revenue THIS fiscal year voids
    exemption CH79169 → full s. 496.405 registration within 30 days. GIK
    likely counts. Angeline computes crossing date NOW.
-2. **The 5 execs ARE the board** (no independents yet, bylaws never adopted).
-   Comp policy draft blocks salaries until ≥2 independent directors + comp
-   committee. Gates October payroll and task 08.
-3. **Officer-slate discrepancy:** bylaws draft says Angeline = Treasurer,
-   Secretary = [CONFIRM]; site/leadership.ts says "Secretary & CFO". Resolve
-   before anyone signs anything.
+2. **The board is THREE directors, not five** — corrected 2026-08-20.
+   Verified against `grant_materials/SparkCreatives_Board_of_Directors.pdf`
+   (prepared 2026-07-10), which states: "The three directors above constitute
+   the full Board of Directors." Directors = **Maureen Ella** (President &
+   ED), **Kyle Lamban** (VP & COO), **Angeline Sals** (Secretary & CFO).
+   **Mileah Caldeo and Lucas Lamban are volunteer leadership, explicitly
+   non-director.** No independents yet; bylaws never adopted. Comp policy
+   draft blocks salaries until ≥2 independent directors + comp committee —
+   gates October payroll and task 08.
+   ⚠️ This line previously read "The 5 execs ARE the board." That was wrong,
+   and because agents treat this file as authoritative it propagated into
+   funder-facing drafts and caused the cycle-5 honesty gate to flag the
+   *correct* 3-person figure as an error. Machine-readable source now lives in
+   `src/content/leadership.ts` — use the `board` export, never
+   `leadership.length`.
+3. ~~**Officer-slate discrepancy**~~ — **RESOLVED 2026-08-20.** The board
+   document agrees with `leadership.ts`: Angeline Sals is **Secretary & Chief
+   Financial Officer**. The bylaws draft (which said Treasurer, Secretary
+   [CONFIRM]) is the outlier and should be conformed to the board document
+   before anyone signs it.
 4. Cebu fiscal agreement unsigned → keep "will be governed" (committed-future
    tense) everywhere until signed; then upgrade wording (grep the docs).
 5. Match-challenge donor ($25–50k, ask by Sept) — the fall's #1 ask.
@@ -118,6 +132,15 @@ the donor network; capacity is Maureen + Kyle at 15–20 hrs/wk.
   governance suite + flagged the FDACS $50k trigger; fiscal agreement updated
   to 7-year retention + no-transfer-until-report rule. MEMORY.md created and
   wired into AGENTS.md. All committed + pushed + deploy verified.
+- **2026-08-20** — Applied cycles #4 + #5 scorecard diffs (cycle #4's had gone
+  unpushed, so #5 re-flagged it — same failure twice). **Corrected the board
+  headcount repo-wide:** three directors, not five. This file's own "5 execs ARE
+  the board" line was the false source; agents read it as authoritative, it
+  reached funder-facing drafts, and cycle #5's honesty gate flagged the *correct*
+  figure as an error. Added `board` / `volunteerLeadership` /
+  `hasIndependentDirectors` exports to `leadership.ts` as the machine-readable
+  source. Fixed org-age errors ("two years"/"third year") in four more grant
+  drafts. Officer-slate discrepancy resolved in favor of the board document.
 - **2026-08-09** — Reconciled cadence cycles #2 (07-27) and #3 (08-03) into
   `docs/campaign/scorecard.md`: grants-submitted 0→5 ($28,500), Jaguars and
   Awesome Foundation stages corrected to `submitted`, Global Fund for Children
