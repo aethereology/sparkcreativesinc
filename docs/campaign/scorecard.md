@@ -13,7 +13,7 @@ repo).
 
 ---
 
-## Topline (as of 2026-08-20)
+## Topline (as of 2026-08-20, updated pm)
 
 | Metric | Now | Target | Field in campaign.ts |
 |---|---:|---:|---|
@@ -21,10 +21,40 @@ repo).
 | GIK booked (fair market value) | $0 | $700,000 | `gikBookedUsd` |
 | Boxes packed | 84 | 5,000 | `boxesPacked` |
 | Prospects asked | 0 | 40 | — |
-| Grants submitted | 5 | 15 | — |
-| Asks made this week | 0 | ≥5 | — |
+| Grants submitted | 7 | 15 | — |
+| Asks made this week | 2 | ≥5 | — |
 
 ## Weekly log
+
+### 2026-08-20 (pm) — TWO APPLICATIONS SENT, $20,000 in new asks
+
+First submissions since 2026-07-10. Six-week send drought over.
+
+- **DanPaul Foundation — $15,000, sent by email.** Verified clean at source; no
+  published response timeline, so nothing to wait on. Follow up once at ~90 days
+  (2026-11-20) if silent.
+- **Kars4Kids — $5,000, submitted via portal.** Ask had been corrected upward
+  from $1,500 after reading the funder's own "typically awarded in the amount of
+  $5,000" line.
+- **Running totals: 7 grants submitted, $48,500 in asks** (was 5 / $28,500).
+- Both carry the corrected organizational facts — three-director board,
+  ~18-month age, exemption effective 2025-03-27 — so this is also the first pair
+  of submissions with no known factual defect.
+
+**The part that matters for this scorecard, stated plainly: neither award can be
+banked before Dec 31.** Kars4Kids publishes 4–6 months typical and up to a year,
+which puts a decision at Dec 2026–Feb 2027 at the earliest. DanPaul publishes no
+timeline. Cash raised stays **$0** and the Dec 31 cash line is untouched by
+today's work. Grant applications are the right long game and the pipeline is now
+genuinely healthy — but the $300k cash target still rests entirely on gifts and
+asks that convert inside 19 weeks. The match-challenge donor ask
+(**$25k–$50k, owner M, targeted for September**) is still the single highest-
+leverage item on this page and has not moved since W1.
+
+- **Still open:** Jim Moran LOI ($25,000) needs Maureen's review + a SmartSimple
+  portal account. Awesome Foundation chapter question unresolved. Angeline's
+  FDACS $50k crossing date and the Rotary FDACS question are both into a 4th
+  week.
 
 ### 2026-08-20 — cycles #4 (08-10) and #5 (08-17) applied
 
