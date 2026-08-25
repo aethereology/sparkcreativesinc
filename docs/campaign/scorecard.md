@@ -13,7 +13,7 @@ repo).
 
 ---
 
-## Topline (as of 2026-08-20, updated pm)
+## Topline (as of 2026-08-25)
 
 | Metric | Now | Target | Field in campaign.ts |
 |---|---:|---:|---|
@@ -21,8 +21,8 @@ repo).
 | GIK booked (fair market value) | $0 | $700,000 | `gikBookedUsd` |
 | Boxes packed | 84 | 5,000 | `boxesPacked` |
 | Prospects asked | 0 | 40 | — |
-| Grants submitted | 7 | 15 | — |
-| Asks made this week | 2 | ≥5 | — |
+| Grants submitted | 8 | 15 | — |
+| Asks made this week | 3 | ≥5 | — |
 
 ## Weekly log
 
@@ -55,6 +55,49 @@ leverage item on this page and has not moved since W1.
   portal account. Awesome Foundation chapter question unresolved. Angeline's
   FDACS $50k crossing date and the Rotary FDACS question are both into a 4th
   week.
+
+### 2026-08-25 — JIM MORAN LOI SUBMITTED ($25,000). Three applications in five days.
+
+- **Jim Moran Foundation — $25,000 LOI submitted** via SmartSimple (application
+  2026-5669). Status notification within **~90 days (~2026-11-23)**; if it is a
+  priority fit the Foundation invites a full application and generally conducts
+  a **site visit**.
+- **Running totals: 8 grants submitted, $73,500 in asks** (was 5 / $28,500 on
+  Aug 9). **$45,000 of that went out in the last five days** — DanPaul $15,000
+  and Kars4Kids $5,000 on Aug 20, Jim Moran $25,000 today.
+- **The six-week send drought is over.** No application had gone out since
+  2026-07-10. The constraint was never draft supply; it was the send step.
+
+**What the portal session caught.** The Jim Moran application had been created
+earlier and pre-populated with values that would have gone to a funder unread:
+operating budget listed as $78,725 (the Spark Boxes program-package figure, not
+the org budget — corrected to $42,050); county split claiming 50% Duval / 25%
+Palm Beach / 25% Broward, when the organization operates in Duval and Cebu only
+(corrected to Duval 100%); a program period running to 2031; and a board chair
+name that does not exist. Two figures were also resized to survive scrutiny —
+250 boxes at the board's real ~$60 unit cost rather than 100 at a $150
+*suggested giving* level, and 60 Spark Studio participants rather than 150,
+which would have been nearly 3x the entire volunteer base.
+
+- **Still $0 cash, $0 GIK, 84 boxes — 8 weeks flat.** This entry is the best
+  fundraising week on record and it moves none of those three numbers. Nothing
+  submitted can be banked by Dec 31: Kars4Kids states 4–6 months and up to a
+  year, DanPaul publishes no timeline, and Jim Moran runs ~90 days to
+  notification and then a second full-application stage. **18.3 weeks remain.**
+- **The match-challenge donor ($25k–$50k, owner M, targeted September) is now
+  the only item on this page that can move the Dec 31 cash line.** It has not
+  moved since W1. September begins in six days.
+- **New standing task: site-visit readiness.** The LOI commits to 250 boxes and
+  60 Studio participants against verified lifetime figures of 84 boxes and 217
+  families. That gap is the first question a program officer asks. Prepare for
+  it now rather than in November.
+- **Carried, unresolved into a 4th week:** Angeline's FDACS $50k crossing-date
+  calculation — materially more urgent with $73,500 in asks outstanding — and
+  the Rotary District 6970 FDACS question.
+- **Next five asks:** 1. Match-challenge donor — M — in person before Sep 30 ·
+  2. Lucy Gooding — K — phone (904) 635-6441 · 3. Crowley Maritime — K —
+  in-kind freight · 4. Catholic parishes / Simbang Gabi — M — outreach now for
+  Dec 15–23 · 5. The Pollination Project — K — rolling micro-grant
 
 ### 2026-08-20 — cycles #4 (08-10) and #5 (08-17) applied
 
@@ -273,12 +316,11 @@ Owners: **M**aureen · **K**yle · **A**ngeline · **Mi**leah · **L**ucas.
 
 ## Pace check (compute each Monday)
 
-Weeks remaining to Dec 31: **19.0** (from Aug 20; was 25 at W1 launch on
-Jul 6, 20.6 on Aug 9). Required average pace, recomputed against zero
-reported progress: **~$15,789 cash/week · ~$36,842 GIK/week · ~259
-boxes/week** — up from ~$12k / ~$28k / ~197 at launch. The required rate
-climbs every week the actuals stay flat. Flag any track >20% behind pace in
-the weekly log — the Monday meeting exists to hear it.
+Weeks remaining to Dec 31: **18.3** (from Aug 25; was 25 at W1 launch on
+Jul 6). Required average pace, recomputed against zero reported progress:
+**~$16,393 cash/week · ~$38,251 GIK/week · ~269 boxes/week**. The required
+rate climbs every week the actuals stay flat. Flag any track >20% behind pace
+in the weekly log — the Monday meeting exists to hear it.
 
 **Actual trailing pace: $0/week cash, $0/week GIK, 0 net boxes/week** (84
 total, unchanged since 2026-07-03/07-05). All three tracks are effectively
