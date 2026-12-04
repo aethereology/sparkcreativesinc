@@ -178,6 +178,28 @@ export function DonationForm({ initialDesignation }: { initialDesignation?: stri
         </p>
       ) : null}
 
+      <section
+        aria-label="Florida charitable solicitation disclosure"
+        className="mt-6 space-y-2 rounded-md border border-border bg-muted p-4 text-sm leading-relaxed text-ink"
+      >
+        <p className="font-semibold">Florida charitable solicitation disclosure</p>
+        <p>
+          A COPY OF THE OFFICIAL REGISTRATION AND FINANCIAL INFORMATION MAY BE OBTAINED
+          FROM THE DIVISION OF CONSUMER SERVICES BY CALLING TOLL-FREE WITHIN THE STATE.
+          REGISTRATION DOES NOT IMPLY ENDORSEMENT, APPROVAL, OR RECOMMENDATION BY THE STATE.
+        </p>
+        <p>
+          <a href="tel:+18004357352" className="underline underline-offset-2">
+            1-800-HELP-FLA (435-7352)
+          </a>
+          {" · "}
+          <a href="https://www.fdacs.gov/" className="underline underline-offset-2">
+            FDACS.gov
+          </a>
+        </p>
+        <p>Florida registration number: CH79169</p>
+      </section>
+
       <button
         type="submit"
         disabled={loading}
